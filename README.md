@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Ramyasri 👋
 
-<!--
-**dev-ramyasri/dev-ramyasri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Developer-in-progress  
+🚀 Building real-world backend projects  
 
-Here are some ideas to get you started:
+## Tech Stack
+- Java
+- Spring Boot
+- FastAPI
+- TypeScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+- Passionate about backend development
+- Learning by building projects
+- Focused on clean code & real-world applications
+
+## Goals
+- Become a strong backend developer
+- Build production-level projects
+- Contribute to open source
